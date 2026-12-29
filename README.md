@@ -28,7 +28,7 @@ An LLM is a reasoning component, not a replacement for every task. Use determini
 | [governed-text-to-sql](https://github.com/sasireddyvari/governed-text-to-sql) | Deterministic query routing, policy-filtered schemas and read-only SQL execution |
 | [distributed-forecasting-engine](https://github.com/sasireddyvari/distributed-forecasting-engine) | Rolling backtesting, adaptive model selection, parallel forecasting and reconciliation |
 | [multimodal-document-intelligence](https://github.com/sasireddyvari/multimodal-document-intelligence) | Native PDF extraction, OCR on demand, vision-assisted fields and evidence review |
-| [ai-model-leaderboard](https://github.com/sasireddyvari/ai-model-leaderboard) | Dynamic Arena rankings, model comparison and historical scores |
+| [aihub-leaderboard](https://github.com/sasireddyvari/aihub-leaderboard) | [Live AI Hub Leaderboard](https://aihub-leaderboard.web.app/) — daily AI rankings, retrieval models, architecture guidance and deployment cost estimates |
 | [llm-evaluation-observability](https://github.com/sasireddyvari/llm-evaluation-observability) | DeepEval, Ragas, Prometheus and Grafana integration |
 | [ai-ops-copilot](https://github.com/sasireddyvari/ai-ops-copilot) | Incident triage, knowledge retrieval and operational decision support |
 | [food-nbx](https://github.com/sasireddyvari/food-nbx) | Demand forecasting, inventory and customer decision intelligence |
