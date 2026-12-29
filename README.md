@@ -27,6 +27,7 @@ An LLM is a reasoning component, not a replacement for every task. Use determini
 | [sovereign-ai-stack](https://github.com/sasireddyvari/sovereign-ai-stack) | Private inference gateway, model routing, admission controls and operational metrics |
 | [governed-text-to-sql](https://github.com/sasireddyvari/governed-text-to-sql) | Deterministic query routing, policy-filtered schemas and read-only SQL execution |
 | [distributed-forecasting-engine](https://github.com/sasireddyvari/distributed-forecasting-engine) | Rolling backtesting, adaptive model selection, parallel forecasting and reconciliation |
+| [multimodal-document-intelligence](https://github.com/sasireddyvari/multimodal-document-intelligence) | Native PDF extraction, OCR on demand, vision-assisted fields and evidence review |
 | [ai-ops-copilot](https://github.com/sasireddyvari/ai-ops-copilot) | Incident triage, knowledge retrieval and operational decision support |
 | [food-nbx](https://github.com/sasireddyvari/food-nbx) | Demand forecasting, inventory and customer decision intelligence |
 | [retrieval-augmented-generation](https://github.com/sasireddyvari/retrieval-augmented-generation) | Retrieval, query expansion and reranking experiments |
