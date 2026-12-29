@@ -25,6 +25,7 @@ An LLM is a reasoning component, not a replacement for every task. Use determini
 | [agentic-ai-runtime](https://github.com/sasireddyvari/agentic-ai-runtime) | Adaptive LangGraph routing, execution policies, quality gates and persistent recovery |
 | [agent-eval-bench](https://github.com/sasireddyvari/agent-eval-bench) | Deterministic-first agent evaluation, execution assertions and regression benchmarks |
 | [sovereign-ai-stack](https://github.com/sasireddyvari/sovereign-ai-stack) | Private inference gateway, model routing, admission controls and operational metrics |
+| [governed-text-to-sql](https://github.com/sasireddyvari/governed-text-to-sql) | Deterministic query routing, policy-filtered schemas and read-only SQL execution |
 | [ai-ops-copilot](https://github.com/sasireddyvari/ai-ops-copilot) | Incident triage, knowledge retrieval and operational decision support |
 | [food-nbx](https://github.com/sasireddyvari/food-nbx) | Demand forecasting, inventory and customer decision intelligence |
 | [retrieval-augmented-generation](https://github.com/sasireddyvari/retrieval-augmented-generation) | Retrieval, query expansion and reranking experiments |
