@@ -10,7 +10,7 @@ Agentic AI · Sovereign AI · Distributed Systems · GenAI · MLOps · LLMOps
 
 | Applied technical experience | Enterprise AI solutions | Combined savings supported | Education |
 | :--- | :--- | :--- | :--- |
-| 10+ years (7+ professional) | 16+ across delivery stages | ~$1.5M | M.Tech., BITS Pilani |
+| 10+ years | 62+ across delivery stages | ~$1.5M | M.Tech., BITS Pilani |
 
 ## Engineering philosophy
 
