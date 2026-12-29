@@ -24,10 +24,10 @@ An LLM is a reasoning component, not a replacement for every task. Use determini
 | --- | --- |
 | [agentic-ai-runtime](https://github.com/sasireddyvari/agentic-ai-runtime) | Adaptive LangGraph routing, execution policies, quality gates and persistent recovery |
 | [ai-ops-copilot](https://github.com/sasireddyvari/ai-ops-copilot) | Incident triage, knowledge retrieval and operational decision support |
-| [food-nbx](https://github.com/sasireddyvari/food_nbx) | Demand forecasting, inventory and customer decision intelligence |
-| [retrieval-augmented-generation](https://github.com/sasireddyvari/Retrieval-Augmented-Generation-RAG) | Retrieval, query expansion and reranking experiments |
-| [agentic-ai-patterns](https://github.com/sasireddyvari/tips_tricks_agentic_ai) | Agent orchestration, tool integration, evaluation and guardrails |
-| [fovea-ai](https://github.com/sasireddyvari/FoveaAI) | Computer vision research prototype and explainability |
+| [food-nbx](https://github.com/sasireddyvari/food-nbx) | Demand forecasting, inventory and customer decision intelligence |
+| [retrieval-augmented-generation](https://github.com/sasireddyvari/retrieval-augmented-generation) | Retrieval, query expansion and reranking experiments |
+| [agentic-ai-patterns](https://github.com/sasireddyvari/agentic-ai-patterns) | Agent orchestration, tool integration, evaluation and guardrails |
+| [fovea-ai](https://github.com/sasireddyvari/fovea-ai) | Computer vision research prototype and explainability |
 
 ## Technical focus
 
