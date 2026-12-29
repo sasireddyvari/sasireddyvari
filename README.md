@@ -36,4 +36,4 @@ An LLM is a reasoning component, not a replacement for every task. Use determini
 - **Distributed systems:** PySpark, SQL, Databricks, data pipelines, FastAPI and enterprise integration.
 - **Engineering quality:** Testing, reproducible experiments, observability, architecture trade-offs and failure recovery.
 
-The public repositories are reference implementations, research prototypes and experiments. Professional impact figures above relate to enterprise work, not the performance of these repositories.
+My public repositories showcase AI engineering projects, architectural implementations and applied research. Professional impact figures above relate to enterprise work, not the performance of these repositories.
