@@ -16,7 +16,7 @@ Applied engineering includes independent projects from October 2016; professiona
 
 ## Enterprise delivery
 
-- Lead and mentor four engineers; collaborate with 9+ cross-functional teams and own architecture, engineering standards, code reviews and production releases.
+- Lead and mentor, collaborate with 9+ cross-functional teams and own architecture, engineering standards, code reviews and production releases.
 - OoredooLens: 50K interactions/week across 5+ systems; 90% manual effort reduction.
 - NBx: ~50M rows, ~3M daily records; pipeline runtime reduced from 18 to 2.5 hours (86.1%); 85% recall.
 - CVM: KWD 14K/month incremental revenue and 12% average campaign uplift.
