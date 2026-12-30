@@ -1,16 +1,27 @@
 # Sasi Reddyvari
 
-**Principal Forward Deployed Engineer| Principal AI/ML Architect | AI Engineering Leader**
+**Principal Forward Deployed Engineer | AI/ML Architect | AI Engineering Leader**
 
-Building reliable enterprise AI systems at scale.
+I lead enterprise AI engineering at Ooredoo Kuwait’s AI Centre of Excellence, owning customer discovery, architecture, hands-on development, integration, evaluation and production delivery.
 
-Agentic AI · Sovereign AI · Distributed Systems · GenAI · MLOps · LLMOps
+Enterprise & Agentic AI · Distributed AI Systems · Zero-to-One Product Engineering
 
-[Portfolio](https://sasireddyvari-about.web.app)
+[Portfolio](https://sasireddyvari-about.web.app/) · [Résumé, CV & cover letter](https://sasireddyvari-about.web.app/about#profile-downloads) · [AI Hub Leaderboard](https://aihub-leaderboard.web.app/)
 
-| Applied technical experience | Enterprise AI solutions | Combined savings supported | Education |
-| :--- | :--- | :--- | :--- |
-| 10+ years | 62+ across delivery stages | ~$1.5M | M.Tech., BITS Pilani |
+| Applied engineering | Ooredoo AI solutions | Sovereign AI platform | Cost savings supported |
+| --- | --- | --- | --- |
+| 10+ years | 16+ across delivery stages | 20+ agents | USD 1.5M |
+
+Applied engineering includes independent projects from October 2016; professional employment began in May 2019. M.Tech. in Data Science & Engineering, BITS Pilani (2023).
+
+## Enterprise delivery
+
+- Lead and mentor four engineers; collaborate with 9+ cross-functional teams and own architecture, engineering standards, code reviews and production releases.
+- OoredooLens: 50K interactions/week across 5+ systems; 90% manual effort reduction.
+- NBx: ~50M rows, ~3M daily records; pipeline runtime reduced from 18 to 2.5 hours (86.1%); 85% recall.
+- CVM: KWD 14K/month incremental revenue and 12% average campaign uplift.
+- NetX and inventory optimization: USD 750K savings supported each; network traffic forecasting across 3,100 sites.
+- NMS: KWD 18K/day identified, unrealized revenue potential.
 
 ## Engineering philosophy
 
