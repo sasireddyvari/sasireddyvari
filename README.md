@@ -6,7 +6,7 @@ I lead enterprise AI engineering at Ooredoo Kuwait’s AI Centre of Excellence, 
 
 Enterprise & Agentic AI · Distributed AI Systems · Zero-to-One Product Engineering
 
-[Portfolio](https://sasireddyvari-about.web.app/) · [Résumé, CV & cover letter](https://sasireddyvari-about.web.app/about#profile-downloads) · [AI Hub Leaderboard](https://aihub-leaderboard.web.app/)
+[Portfolio](https://sasireddyvari-about.web.app/) · [Résumé, CV & cover letter](https://sasireddyvari-about.web.app/about#profile-downloads) · [AI Hub Leaderboard](https://aihub-leaderboard.web.app/) · [Engineering notes](https://sasireddyvari-about.web.app/insights#deterministic-first)
 
 | Applied engineering | Ooredoo AI solutions | Sovereign AI platform | Cost savings supported |
 | --- | --- | --- | --- |
